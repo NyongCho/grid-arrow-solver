@@ -1,0 +1,11 @@
+# Only these files belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/README.ko.md
+!/solver.py
+!/test_solver.py
+!/generator.py
+!/simulate.py
+!/viewer.py
+!/test_simulation.py
